@@ -24,3 +24,30 @@
 - Navigatie
 - Content toevoegen
 
+### Roemer
+- Figma starten
+- Basis code opzetten
+
+### Eliza 
+🟢 Werkt graag zelfstandig
+- Schets fase
+- Begin code
+
+### Fouad 
+- Debriefing
+- Figma Wireframes
+- Schetsen 
+- Basis code
+
+### Chris 
+- Debriefing
+- Schetsen
+- Basis code
+
+### Chaan
+🟢 Design skills
+- Debriefing ?
+- Schetsen Figma
+- Basis ontwerp
+- Waar is je code?
+
